@@ -1,3 +1,5 @@
+
+
 # 🗺️ Matriklar Scraper
 
 A Python project that fetches Faroese land registry (matriklar) data from the public GIS API and enriches it with owner information via web scraping. Built for clean reproducibility using [`uv`](https://github.com/astral-sh/uv) for dependency and environment management.
@@ -19,7 +21,7 @@ A Python project that fetches Faroese land registry (matriklar) data from the pu
 
 ### Prerequisites
 
-- Python 3.8 or higher
+- Python 3.13 or higher
 - Git
 - pipx (for installing uv)
 - Google Chrome
